@@ -6,7 +6,7 @@ khidma app allow cutomers to search for nearby workers, view their profiles, rea
 
 ## AWS Architecture
 
-![Khidma AWS Architecture](./Images/AWS_SOL.drawio.png)
+![Khidma AWS Architecture](./Images/AWS_SOL.png)
 
 ## AWS Architecture Components
 
